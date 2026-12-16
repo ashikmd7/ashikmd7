@@ -24,25 +24,6 @@
   </a>
 </p>
 
-<!-- STREAK -->
-
-<p align="center">
-  <img width="60%" src="https://streak-stats.demolab.com?user=ashikmd7&theme=github-dark-blue&hide_border=true" />
-</p>
-
-<!-- ACTIVITY -->
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ashikmd7&bg_color=0d1117&color=2ea043&line=2ea043&point=ffffff&area=true&hide_border=true" />
-</p>
-
-<!-- STATS -->
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ashikmd7&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=false&count_private=false" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashikmd7&layout=compact&hide_border=true&theme=github_dark" />
-</p>
-
 <!-- SUMMARY -->
 
 <p align="center">
